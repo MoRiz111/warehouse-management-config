@@ -24,3 +24,7 @@ eureka:
 
 test:
   message: Hello from Auth Service
+
+jwt:
+  secret: ${JWT_SECRET}
+  expiration: 900000
